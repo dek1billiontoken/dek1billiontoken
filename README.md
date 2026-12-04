@@ -1,10 +1,10 @@
-- 👋 Hi, I’m @Bot01854
-- 👀 I’m interested in ...
-- 🌱 I’m currently learning ...
-- 💞️ I’m looking to collaborate on ...
-- 📫 How to reach me ...
+# Hi, I'm Nattapong 👋
 
-<!---
-Bot01854/Bot01854 is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-You can click the Preview link to take a look at your changes.
---->
+Software developer based in Thailand 🇹🇭, working at Prompt Technical Services Co., Ltd.
+
+- 🔭 Working on Python, AI/LLM tooling, and Thai geographic data
+- 🌱 Currently learning agentic coding workflows and MLOps
+- 🤝 Open to collaborating on open-source AI and data projects
+- 🤗 Models & datasets: [huggingface.co/JonusNattapong](https://huggingface.co/JonusNattapong)
+
+**Tech:** Python · JavaScript/TypeScript · SQL Server · Rust · Docker
